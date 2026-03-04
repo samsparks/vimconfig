@@ -14,3 +14,4 @@ $ git -C bundle clone https://github.com/VundleVim/Vundle.vim.git
 ```sh
 $ vim +PluginInstall vimrc
 ```
+
